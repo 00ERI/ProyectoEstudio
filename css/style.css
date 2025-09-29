@@ -1,0 +1,15 @@
+/* Tarea marcada como hecha */
+li input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Botón eliminar */
+.delete-btn {
+  margin-left: 10px;
+  background: lightcoral;
+  border: none;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
